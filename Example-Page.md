@@ -1,0 +1,1 @@
+Here is an example of a page linked to from the main wiki page.
