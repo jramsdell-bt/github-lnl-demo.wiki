@@ -1,2 +1,3 @@
-Example of a sidebar
+## Example of a sidebar
 
+[[Useful Link|Example Page]]
